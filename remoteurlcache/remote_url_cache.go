@@ -6,6 +6,11 @@ import (
 	"time"
 )
 
+const (
+	ServerURL = ""
+	AuthHeader    = ""
+)
+
 type Client struct {
 }
 
